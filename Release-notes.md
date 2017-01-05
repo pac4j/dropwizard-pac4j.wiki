@@ -2,6 +2,14 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 See the [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
+### Version 1.1.0 (unreleased)
+
+* `Pac4jFactory` does not use immutable collections anymore ([#14](https://github.com/pac4j/dropwizard-pac4j/issues/14))
+* The bundle now enable session management in Jetty **by default** ([#15](https://github.com/pac4j/dropwizard-pac4j/issues/15) [#16](https://github.com/pac4j/dropwizard-pac4j/pull/16))
+* The default pac4j client can now be configured ([commit](https://github.com/pac4j/dropwizard-pac4j/commit/34b76199a5456ea1cf0ec7cc6febeac22b767f0d))
+* The default pac4j clients for annotations can now be configured ([commit](https://github.com/pac4j/dropwizard-pac4j/commit/34b76199a5456ea1cf0ec7cc6febeac22b767f0d))
+* Servlet filters can now be configured on top of Jersey filters ([#12](https://github.com/pac4j/dropwizard-pac4j/pull/12))
+
 ### Version 1.0.0:
 * This is the first version of the library, based on pac4j 1.9.4 and jax-rs-pac4j 1.0.0.
 * Setup everything needed for protecting Jersey resources (based on jax-rs-pac4j)

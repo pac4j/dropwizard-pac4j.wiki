@@ -2,6 +2,11 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 See the [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
+### Version 1.1.1 (Unreleased):
+
+* Upgrade to jax-rs-pac4j 1.1.1
+* Allow users to change the implementation of `HttpActionAdapter` set in pac4j `Config` ([#21](https://github.com/pac4j/dropwizard-pac4j/issues/21))
+
 ### Version 1.1.0:
 
 * Upgrade to jax-rs-pac4j 1.1.0 and pac4j 1.9.5

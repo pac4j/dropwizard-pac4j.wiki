@@ -4,8 +4,9 @@ See the [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/
 
 ### Version 1.1.1 (Unreleased):
 
-* Upgrade to jax-rs-pac4j 1.1.1
+* Upgrade to jax-rs-pac4j 1.1.1 and pac4j 1.9.6
 * Allow users to change the implementation of `HttpActionAdapter` set in pac4j `Config` ([#21](https://github.com/pac4j/dropwizard-pac4j/issues/21))
+* Allow users to change the implementation of `SecurityLogic`, `CallbackLogic` and `ApplicationLogoutLogic` set in pac4j `Config` ([#20](https://github.com/pac4j/dropwizard-pac4j/issues/20))
 
 ### Version 1.1.0:
 

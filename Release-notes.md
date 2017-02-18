@@ -3,7 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 ### Version 2.0.0-RC1 (Unreleased)
 
 * Upgrade to jax-rs-pac4j 2.0.0-RC1 and pac4j 2.0.0-RC1
-* Renamed FilterConfiguration to JaxRsSecurityFilterConfiguration in Pac4jFactory ([#18](https://github.com/pac4j/dropwizard-pac4j/issues/18))
+* Renamed `FilterConfiguration` to `JaxRsSecurityFilterConfiguration` in `Pac4jFactory` ([#18](https://github.com/pac4j/dropwizard-pac4j/issues/18))
 
 ### Version 1.2.1:
 

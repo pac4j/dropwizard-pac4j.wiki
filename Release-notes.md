@@ -4,7 +4,6 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 
 * Upgrade to jax-rs-pac4j 2.0.0-RC1 and pac4j 2.0.0-RC1
 * Renamed `FilterConfiguration` to `JaxRsSecurityFilterConfiguration` in `Pac4jFactory` ([#18](https://github.com/pac4j/dropwizard-pac4j/issues/18))
-* `ApplicationLogoutFilter` becomes `LogoutFilter` and handles both application and identity provider logouts
 
 ### Version 1.2.1:
 

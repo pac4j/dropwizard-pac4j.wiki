@@ -8,12 +8,12 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 ### Version 1.2.1:
 
 * Upgrade to jax-rs-pac4j 1.2.1
+* Allow users to change the implementation of `SecurityLogic`, `CallbackLogic` and `ApplicationLogoutLogic` set in pac4j `Config` ([#20](https://github.com/pac4j/dropwizard-pac4j/issues/20))
 
-### Version 1.2.0:
+### Version 1.2.0 (please prefer to use 1.2.1)
 
 * Upgrade to jax-rs-pac4j 1.2.0 and pac4j 1.9.6
 * Allow users to change the implementation of `HttpActionAdapter` set in pac4j `Config` ([#21](https://github.com/pac4j/dropwizard-pac4j/issues/21))
-* Allow users to change the implementation of `SecurityLogic`, `CallbackLogic` and `ApplicationLogoutLogic` set in pac4j `Config` ([#20](https://github.com/pac4j/dropwizard-pac4j/issues/20))
 
 ### Version 1.1.0:
 

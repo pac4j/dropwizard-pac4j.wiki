@@ -1,5 +1,15 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
+### Version 2.0.0-RC3 (Unreleased)
+
+* Upgrade to jax-rs-pac4j 2.0.0-RC3
+
+### Version 2.0.0-RC2
+
+* Upgrade to jax-rs-pac4j 2.0.0-RC2, pac4j 2.0.0-RC2 and j2e-pac4j 2.0.0-RC2
+* Upgrade to dropwizard 1.1.0
+* Wrongly named setter in 2.0.0-RC1 prevented configuring logout logic ([commit](https://github.com/pac4j/dropwizard-pac4j/commit/db49e17eef05f9751806cfd5db80afefd890d98c))
+
 ### Version 2.0.0-RC1
 
 * Upgrade to jax-rs-pac4j 2.0.0-RC1 and pac4j 2.0.0-RC1

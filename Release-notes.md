@@ -1,8 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
-### Version 2.0.0-RC3 (Unreleased)
+### Version 2.0.0
 
-* Upgrade to jax-rs-pac4j 2.0.0-RC3
+* Upgrade to jax-rs-pac4j 2.0.0, pac4j 2.0.0 and j2e-pac4j 2.0.0
+* Compatible with pac4j-config for property-based configurations ([#27](https://github.com/pac4j/dropwizard-pac4j/issues/27))
+* Improved testing with `ResourceTestRule` ([#30](https://github.com/pac4j/dropwizard-pac4j/issues/30))
 
 ### Version 2.0.0-RC2
 

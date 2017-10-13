@@ -1,6 +1,6 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
-### Version 2.0.2 (Unreleased)
+### Version 2.0.2
 
 * Upgrade to pac4j 2.1.0, j2e-pac4j 3.0.0 and dropwizard 1.2.0
 

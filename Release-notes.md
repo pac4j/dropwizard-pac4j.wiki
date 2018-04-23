@@ -2,7 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 
 ### Version 3.0.0 (Unreleased)
 
-* Upgrade to pac4j 3.0.0, j2e-pac4j 4.0.0 and jersey-pac4j 3.0.0
+* Upgrade to pac4j 3.0.0-RC1, j2e-pac4j 4.0.0-RC1 and jersey225-pac4j 3.0.0
 
 ### Version 2.2.0 (Unreleased) 
 

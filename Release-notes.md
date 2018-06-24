@@ -1,11 +1,11 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
-### Version 3.0.0 (Unreleased)
+### Version 3.0.0
 
 * Upgrade to pac4j 3.0.0, j2e-pac4j 4.0.0 and jersey225-pac4j 3.0.0
 * Fix support for Guice thanks to [ganeshs](https://github.com/ganeshs) ([#43](https://github.com/pac4j/dropwizard-pac4j/issues/43))
 
-### Version 2.3.0 (Unreleased)
+### Version 2.3.0
 
 * Upgrade to jersey-pac4j 2.3.0
 * Fix support for Guice thanks to [ganeshs](https://github.com/ganeshs) ([#43](https://github.com/pac4j/dropwizard-pac4j/issues/43))

@@ -3,6 +3,9 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 ### Version 4.0.0
 
 - Update to pac4j v4, jee-pac4j v5 and jersey225-pac4j v4
+### Version 4.0.0
+
+- Update to pac4j v4, jee-pac4j v5 and jersey225-pac4j v4
 
 ### Version 3.0.0
 

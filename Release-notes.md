@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
 
+### Version 6.0.0
+- Update to pac4j v6 and JDK 17
+
 ### Version 5.0.0
 
 - Updated to Dropwizard v2

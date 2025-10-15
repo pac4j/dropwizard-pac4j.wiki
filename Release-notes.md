@@ -2,6 +2,8 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 
 ### Version 6.0.0
 - Update to pac4j v6 and JDK 17
+### Version 6.0.0
+- Update to pac4j v6 and JDK 17
 
 ### Version 5.0.0
 

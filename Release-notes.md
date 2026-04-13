@@ -4,7 +4,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and 
 - Update to Dropwizard v5
 
 ### Version 6.0.0
-- Update to pac4j v6 and JDK 17
+- Update to pac4j v5 and JDK 17
 
 ### Version 5.0.0
 

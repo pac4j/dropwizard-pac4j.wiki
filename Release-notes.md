@@ -1,4 +1,16 @@
-See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-Notes) as well.
+See the [pac4j release notes](https://www.pac4j.org/docs/release-notes.html) and [jax-rs-pac4j release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-notes) as well.
+
+### Version 8.1.0
+- Updated to jax-rs-pac4j v8.1.0
+- Several servlet filters of the same type (e.g. several `servlet.security` entries) are now applied with their own configuration: previously, the configuration of the last one was used for all their mappings
+- Only one `globalFilters` entry is supported: the application now fails at startup if several ones are defined (previously, the other ones were silently ignored)
+- Indirect clients used in servlet filters now redirect to the identity provider instead of returning a 401 error (JAX-RS requests are still considered as AJAX requests): see `DropwizardAjaxRequestResolver`
+- The nested configurations of the `pac4j` section (like the `mapping` of the `callback` and `logout` filters) are now validated: annotate the `pac4j` field of your configuration with `@Valid`
+- New `defaultClient` property for the servlet `callback` filter
+- **Breaking change**: removed `DefaultFeatureSupport`, `Pac4jMixins`, `Pac4jFeatureSupport` and `Pac4jBundle.supportedFeatures()`, which were no longer used since pac4j is configured by a `ConfigFactory`: the bundle does not customize the application's `ObjectMapper` anymore
+
+### Version 8.0.1
+- The session store factory defined by the `ConfigFactory` is no longer overridden ([#674](https://github.com/pac4j/dropwizard-pac4j/pull/674))
 
 ### Version 8.0.0
 - Updated to pac4j v6
